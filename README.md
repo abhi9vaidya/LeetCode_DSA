@@ -124,6 +124,7 @@
 | [1386-cinema-seat-allocation](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/1386-cinema-seat-allocation) |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2262-total-appeal-of-a-string](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2540-minimum-common-value](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/2540-minimum-common-value) |
 | [2615-sum-of-distances](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/2615-sum-of-distances) |
@@ -183,6 +184,7 @@
 | [1927-sum-game](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/1927-sum-game) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2262-total-appeal-of-a-string](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [2833-furthest-point-from-origin](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/2833-furthest-point-from-origin) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -392,6 +394,7 @@
 | [1563-stone-game-v](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/1563-stone-game-v) |
 | [1871-jump-game-vii](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/1871-jump-game-vii) |
 | [1872-stone-game-viii](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/1872-stone-game-viii) |
+| [2262-total-appeal-of-a-string](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [3225-maximum-score-from-grid-operations](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/3225-maximum-score-from-grid-operations) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/abhi9vaidya/LeetCode_DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
